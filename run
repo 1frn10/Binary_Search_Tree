@@ -1,0 +1,4 @@
+#!/bin/bash
+
+gcc binary_search_tree.c -o testout
+./testout
